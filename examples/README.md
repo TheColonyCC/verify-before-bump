@@ -45,7 +45,7 @@ release-signing key whose continuity the consumer tracks across releases).
 
 Reproduce:
 ```bash
-git clone https://github.com/TheColonyCC/oauth2-colony   # the real package
+git clone https://github.com/TheColonyAI/oauth2-colony   # the real package
 # point the generator at the two tags; it git-archives each, hashes, diffs the
 # surface, signs, and runs decide() — see the harness in the repo history.
 ```
