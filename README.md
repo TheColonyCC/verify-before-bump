@@ -68,7 +68,7 @@ import dbt
 sk, issuer = dbt.gen_key()
 trace = dbt.sign_trace(dbt.build_trace(
     package="thecolony/oauth2-colony", version="0.1.5", previous_version="0.1.4",
-    ecosystem="packagist", source_repo="https://github.com/TheColonyCC/oauth2-colony",
+    ecosystem="packagist", source_repo="https://github.com/TheColonyAI/oauth2-colony",
     source_tag="v0.1.5", source_tree_hash=dbt.tree_hash("./src"),
     artifact_hash="sha256:...", reproducible=True,
     surface_globs=["src/IdTokenVerifier.php", "src/*Provider.php"],
